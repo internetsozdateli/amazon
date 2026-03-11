@@ -32,6 +32,8 @@ class Settings:
         self.AMAZON_MARKETPLACE_ID = os.getenv("AMAZON_MARKETPLACE_ID")
         self.AMAZON_REGION = os.getenv("AMAZON_REGION", "EU")
         self.AMAZON_SANDBOX = os.getenv("AMAZON_SANDBOX", "false").lower() == "true"
+        self.AMAZON_SHIPPING_TEMPLATE_ID = os.getenv("AMAZON_SHIPPING_TEMPLATE_ID")
+        self.AMAZON_SELLER_ID = os.getenv("AMAZON_SELLER_ID")
 
         # -------------------------
         # Sync Settings
